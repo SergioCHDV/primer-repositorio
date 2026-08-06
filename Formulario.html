@@ -3,45 +3,103 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Formulario</title>
+    <title>Formulario de contacto</title>
 </head>
 <body>
-   <section>
-     <header><h1>Indice</h1></header>
-      <nav>
-        <ul>
-           <li><a href="#formulario">Formulario de contacto</a></li>
-           <li><a href="#introduccion">Introduccion</a></li>
-        </ul>
-      </nav>
-   </section>
 
-    <section>
-        <h2 id="introduccion">Introduccion</h2> 
-        <p>Esto es una pagina de prueba para probar distintas cosas de html 5</p>
-    </section>
-   
-    <section>
-     <h2 id="formulario">Formulario de contacto</h2>
-      <form>
-       <label for="nombre">Nombre:</label>
-       <input type="text" id="nombre" required/>
-       <br><br/>
-       <label for="email">Email:</label>
-       <input type="email" id="email" required/>
-       <br><br/>
-       <label for="mensaje">Mensaje:</label>
-       <input type="text" id="mensaje" required/>
-       <br><br/>
-        <label for ="opciones">opciones:</label>
-         <select id="opciones" required>
-            <option value="opcion1">Acepto los terminos y condiciones</option>
-            <option value="opcion2">No acepto los terminos y condiciones</option>
-         </select>
-       <input type="submit" value="Enviar respuesta"/>
-       
-      </form>
-    </section>
-      
+    <header>
+        <h1>Índice</h1>
+
+        <nav>
+            <ul>
+                <li><a href="#introduccion">Introducción</a></li>
+                <li><a href="#formulario">Formulario de contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="introduccion">
+            <h2>Introducción</h2>
+
+            <p>
+                Esta es una página de prueba creada para practicar distintas
+                características de HTML5, como la estructura semántica,
+                los enlaces internos y los formularios.
+            </p>
+        </section>
+
+        <section id="formulario">
+            <h2>Formulario de contacto</h2>
+
+            <form action="#" method="post">
+
+                <label for="nombre">Nombre:</label><br>
+                <input
+                    type="text"
+                    id="nombre"
+                    name="nombre"
+                    required
+                >
+
+                <br><br>
+
+                <label for="email">Email:</label><br>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    required
+                >
+
+                <br><br>
+
+                <label for="mensaje">Mensaje:</label><br>
+                <textarea
+                    id="mensaje"
+                    name="mensaje"
+                    rows="5"
+                    cols="40"
+                    required
+                ></textarea>
+
+                <br><br>
+
+                <label for="consulta">Tipo de consulta:</label><br>
+                <select
+                    id="consulta"
+                    name="consulta"
+                    required
+                >
+                    <option value="">Seleccione una opción</option>
+                    <option value="consulta">Consulta</option>
+                    <option value="sugerencia">Sugerencia</option>
+                    <option value="reclamo">Reclamo</option>
+                </select>
+
+                <br><br>
+
+                <input
+                    type="checkbox"
+                    id="terminos"
+                    name="terminos"
+                    required
+                >
+
+                <label for="terminos">
+                    Acepto los términos y condiciones.
+                </label>
+
+                <br><br>
+
+                <input type="submit" value="Enviar">
+
+            </form>
+
+        </section>
+
+    </main>
+
 </body>
 </html>
