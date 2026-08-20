@@ -24,8 +24,12 @@ select{
 input[type="submit"]{
     width: auto;
     padding: 8px 15px;
+<<<<<<< HEAD
 }
 
 .nombre-verde{
     background-color:green;
+=======
+    background-color:red;
+>>>>>>> feature/boton-rojo
 }
