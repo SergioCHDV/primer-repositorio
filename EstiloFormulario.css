@@ -24,4 +24,5 @@ select{
 input[type="submit"]{
     width: auto;
     padding: 8px 15px;
+    background-color:red;
 }
